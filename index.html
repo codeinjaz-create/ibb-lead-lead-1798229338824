@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مطعم إب - القائمة الرقمية</title>
+  <style>
+    :root { --bg:#0f172a; --card:#111827; --text:#f8fafc; --muted:#94a3b8; --accent:#10b981; }
+    body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--text); }
+    .wrap { max-width:760px; margin:0 auto; padding:28px 18px; }
+    .card { background:var(--card); border:1px solid #1f2937; border-radius:16px; padding:24px; }
+    h1 { margin:0 0 8px; font-size:26px; }
+    p { color:var(--muted); margin:0 0 18px; line-height:1.6; }
+    .badge { display:inline-block; padding:4px 10px; border-radius:999px; background:#064e3b; color:#6ee7b7; font-size:13px; margin-bottom:14px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; margin:18px 0; }
+    .item { background:#0b1220; border:1px solid #1e293b; border-radius:12px; padding:14px; }
+    .num { font-variant-numeric:tabular-nums; font-weight:700; color:var(--accent); }
+    .btn { display:inline-block; background:var(--accent); color:#052e16; text-decoration:none; font-weight:700; padding:12px 18px; border-radius:10px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="badge">إب - نسخة عرض أولية</div>
+      <h1>مطعم إب</h1>
+      <p>قائمة رقمية سريعة وكتالوج طلب مباشر عبر واتساب، مهيأة للمسح عبر رمز QR.</p>
+      <div class="grid">
+        <div class="item"><div>عرض رئيسي 01</div><div class="num">2,500 YER</div></div>
+        <div class="item"><div>عرض رئيسي 02</div><div class="num">4,000 YER</div></div>
+        <div class="item"><div>باقة عائلية</div><div class="num">8,500 YER</div></div>
+      </div>
+      <a class="btn" href="https://wa.me/967770000000?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A5%D8%A8%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D9%85%D8%A9%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1." target="_blank" rel="noopener">اطلب عبر واتساب</a>
+    </div>
+  </div>
+</body>
+</html>
